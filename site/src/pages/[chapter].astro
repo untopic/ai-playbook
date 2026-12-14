@@ -11,11 +11,10 @@ export async function getStaticPaths() {
 const { entry, next, previous } = Astro.props;
 const { title, order, summary, figure } = entry.data;
 const sections = entry.rendered!.metadata!.headings!.filter(({ depth }) => depth === 2);
-const minutes = Math.ceil(entry.body!.split(/\s+/).length / 220);
 ---
 <Page name={title} description={summary} sections={sections}>
   <header class="opening">
-    <p><span class="pill">Chapter {String(order).padStart(2, "0")}</span> <span class="pill">{minutes} min read</span></p>
+    <p><span class="pill">Chapter {String(order).padStart(2, "0")}</span></p>
     <h1>{title}</h1>
     <p class="summary">{summary}</p>
   </header>
