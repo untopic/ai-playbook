@@ -1,0 +1,12 @@
+{
+  "name": "ai-playbook",
+  "description": "The Product Design Engineering AI Playbook skills and agents",
+  "owner": { "name": "Miguel Medina" },
+  "plugins": [
+    {
+      "name": "ai-playbook",
+      "source": "./",
+      "description": "Frame a brief, write DESIGN.md, find missing states, and review the result."
+    }
+  ]
+}

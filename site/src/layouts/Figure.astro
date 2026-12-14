@@ -1,0 +1,17 @@
+---
+import { plateHtml } from "../figures/kit/iso-kit.mjs";
+import { stageHtml } from "../figures/kit/stage.mjs";
+
+interface Props { name: string; number?: number }
+const { name, number } = Astro.props;
+const figure = await import(`../figures/${name}.mjs`);
+const { meta } = figure;
+const html = plateHtml({ fig: number ? `Fig. ${String(number).padStart(2, "0")}` : "", title: meta.title, readout: meta.say(meta.start), keys: meta.keys, caption: meta.caption, body: stageHtml(figure) });
+---
+<div class="iso machine" data-figure={name} set:html={html} />
+
+<script>
+  import { mount } from "../figures/kit/stage.mjs";
+  const figures = import.meta.glob("../figures/*.mjs");
+  document.querySelectorAll<HTMLElement>("[data-figure]").forEach(async (root) => mount(root, await figures[`../figures/${root.dataset.figure}.mjs`]()));
+</script>

@@ -1,0 +1,12 @@
+---
+// A machine that doesn't move, for links to other chapters
+import { figureSvg } from "../figures/kit/iso-kit.mjs";
+import { WIDTH, HEIGHT } from "../figures/kit/bench.mjs";
+
+interface Props { name?: string; order: number }
+const { name, order } = Astro.props;
+// A chapter without a machine gets its own card in the card index
+const { layers, meta } = await import(`../figures/${name ?? "index-box"}.mjs`);
+const body = layers(name ? meta.start : order);
+---
+<div class="iso still" aria-hidden="true" set:html={figureSvg({ width: WIDTH, height: HEIGHT, label: meta.title, body })} />

@@ -1,0 +1,28 @@
+---
+import Page from "../layouts/Page.astro";
+import Figure from "../layouts/Figure.astro";
+import Still from "../layouts/Still.astro";
+import { chapters, siteHtml, slugOf } from "../playbook";
+
+export async function getStaticPaths() {
+  const list = await chapters();
+  return list.map((entry, index) => ({ params: { chapter: slugOf(entry.id) }, props: { entry, next: list[index + 1], previous: list[index - 1] } }));
+}
+const { entry, next, previous } = Astro.props;
+const { title, order, summary, figure } = entry.data;
+const sections = entry.rendered!.metadata!.headings!.filter(({ depth }) => depth === 2);
+const minutes = Math.ceil(entry.body!.split(/\s+/).length / 220);
+---
+<Page name={title} description={summary} sections={sections}>
+  <header class="opening">
+    <p><span class="pill">Chapter {String(order).padStart(2, "0")}</span> <span class="pill">{minutes} min read</span></p>
+    <h1>{title}</h1>
+    <p class="summary">{summary}</p>
+  </header>
+  {figure && <div class="wide"><Figure name={figure} number={order} /></div>}
+  <article class="prose" set:html={siteHtml(entry.rendered!.html)} />
+  <nav class="turn" aria-label="Previous and next chapter">
+    {previous && <a href={previous.href}><Still name={previous.data.figure} order={previous.data.order} /><span>Previous</span>{previous.data.title}</a>}
+    {next && <a class="next" href={next.href}><Still name={next.data.figure} order={next.data.order} /><span>Next</span>{next.data.title}</a>}
+  </nav>
+</Page>

@@ -1,0 +1,13 @@
+# Other people's articles and recordings: read, paraphrased and credited, never redistributed
+Resources/
+
+# Working notes
+docs/superpowers/
+
+node_modules/
+dist/
+.astro/
+.DS_Store
+*.log
+.claude/settings.local.json
+CLAUDE.local.md

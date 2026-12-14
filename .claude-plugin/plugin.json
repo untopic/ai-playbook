@@ -1,0 +1,8 @@
+{
+  "name": "ai-playbook",
+  "description": "Skills and agents for product design and engineering with Claude Code: frame a brief, write DESIGN.md, find missing states, and review the result.",
+  "version": "1.0.0",
+  "author": { "name": "Miguel Medina", "url": "https://www.untopic.com" },
+  "homepage": "https://github.com/untopic/ai-playbook",
+  "license": "MIT"
+}

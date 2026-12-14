@@ -1,0 +1,38 @@
+---
+import Page from "../layouts/Page.astro";
+import Figure from "../layouts/Figure.astro";
+import { base, chapters, REPO } from "../playbook";
+const list = await chapters();
+---
+<Page description="A guide to using Claude Code across product design and engineering, with skills, agents and templates to install.">
+  <section class="hero">
+    <h1>Product Design Engineering<br /> AI Playbook</h1>
+  </section>
+
+  <section class="wide intro">
+    <div>
+      <p>This is a working guide to designing and building products with AI. It follows a project from the first prompt to the pull request, and shows what to hand over and what to keep at each step.</p>
+      <p>One idea runs through all of it: the AI suggests, you decide.</p>
+    </div>
+    <Figure name="index-box" />
+  </section>
+
+  <section class="wide" aria-labelledby="contents">
+    <h2 id="contents" class="label">Chapters</h2>
+    <ol class="rows">
+      {list.map(({ href, data }) => (
+        <li><a href={href}><span class="no">Chapter {String(data.order).padStart(2, "0")}</span><span class="name">{data.title}</span><span class="what">{data.summary}</span></a></li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="wide install" aria-labelledby="install">
+    <div>
+      <h2 id="install">Take it with you</h2>
+      <p>The repository holds three skills, three agents and six templates. Install the skills and agents as a plugin by typing these in Claude Code.</p>
+      <p><a href={REPO}>See the repository</a> | <a href={`${base}inventory/`}>Browse the full skills inventory</a></p>
+    </div>
+    <pre tabindex="0"><code>/plugin marketplace add untopic/ai-playbook
+/plugin install ai-playbook@ai-playbook</code></pre>
+  </section>
+</Page>

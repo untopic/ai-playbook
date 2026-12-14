@@ -1,0 +1,10 @@
+---
+import { getCollection } from "astro:content";
+import Page from "../layouts/Page.astro";
+import { siteHtml } from "../playbook";
+const [entry] = await getCollection("inventory");
+const sections = entry.rendered!.metadata!.headings!.filter(({ depth }) => depth === 2);
+---
+<Page name="Skills inventory" description="Every skill in the author's Claude setup, grouped by the kind of work, with a link to each source." sections={sections}>
+  <article class="prose inventory" set:html={siteHtml(entry.rendered!.html)} />
+</Page>
