@@ -11,18 +11,15 @@ A guide to using Claude Code across product design and engineering, with the ski
 | | Chapter | What it covers |
 |---|---|---|
 | 1 | [Principles](playbook/01-principles.md) | Six habits, and the whole loop on one page |
-| 2 | [Workspace](playbook/02-workspace.md) | `CLAUDE.md`, connections and permissions |
-| 3 | [SKILL.md](playbook/03-skill-md.md) | Procedures Claude loads when it needs them |
-| 4 | [Agent files](playbook/04-agent-md.md) | Specialists with their own context and tools |
-| 5 | [DESIGN.md](playbook/05-design-md.md) | Your visual system, for people and agents |
-| 6 | [Discover and define](playbook/06-discover-define.md) | Evidence, interviews and the brief |
-| 7 | [Structure and explore](playbook/07-structure-explore.md) | Flows, options and prototypes |
-| 8 | [Design and build](playbook/08-design-build.md) | Screens, states and less code |
-| 9 | [Check and fix](playbook/09-check-fix.md) | Reviews, accessibility and debugging |
-| 10 | [Ship and share](playbook/10-ship-share.md) | Pull requests, and bringing the team along |
-| 11 | [My setup](playbook/11-my-setup.md) | Thirty skills I recommend, and how to install them |
-| 12 | [Ongoing projects](playbook/12-ongoing-projects.md) | What is general, what you reuse, and what belongs to one project |
-| 13 | [Sources](playbook/13-sources.md) | The articles and projects behind each chapter |
+| 2 | [Workspace](playbook/02-workspace.md) | `CLAUDE.md`, skills, agents, `DESIGN.md`, connections and commands |
+| 3 | [Discover and define](playbook/03-discover-define.md) | Evidence, interviews and the brief |
+| 4 | [Structure and explore](playbook/04-structure-explore.md) | Flows, options and prototypes |
+| 5 | [Design and build](playbook/05-design-build.md) | Screens, states and less code |
+| 6 | [Check and fix](playbook/06-check-fix.md) | Reviews, accessibility and debugging |
+| 7 | [Ship and share](playbook/07-ship-share.md) | Pull requests, and bringing the team along |
+| 8 | [My setup](playbook/08-my-setup.md) | Thirty skills I recommend, and how to install them |
+| 9 | [Ongoing projects](playbook/09-ongoing-projects.md) | What is general, what you reuse, and what belongs to one project |
+| 10 | [Sources](playbook/10-sources.md) | The articles and projects behind each chapter |
 
 Short of time? Read 1, then 3, 4 and 5.
 
@@ -81,6 +78,6 @@ Corrections, better examples and stories of what didn't work are all welcome. St
 
 ## Credits
 
-Written by [Miguel Medina](https://www.untopic.com). The structure of this repository is inspired by Monika Zapisek's [design-engineering-playbook](https://github.com/monikazapisek/design-engineering-playbook). The illustrations are made with Ryan's [anatomy](https://github.com/wheresryan22/anatomy). The articles and projects behind each chapter are in [Sources](playbook/13-sources.md).
+Written by [Miguel Medina](https://www.untopic.com). The structure of this repository is inspired by Monika Zapisek's [design-engineering-playbook](https://github.com/monikazapisek/design-engineering-playbook). The illustrations are made with Ryan's [anatomy](https://github.com/wheresryan22/anatomy). The articles and projects behind each chapter are in [Sources](playbook/10-sources.md).
 
 [MIT licence](LICENSE)

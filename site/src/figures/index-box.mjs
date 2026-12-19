@@ -2,13 +2,13 @@
 import { bench, smooth } from "./kit/bench.mjs";
 
 // scripts/check.mjs keeps these in step with the chapter titles
-const CHAPTERS = ["Principles", "Workspace", "SKILL.md", "Agent files", "DESIGN.md", "Discover and define", "Structure and explore", "Design and build", "Check and fix", "Ship and share", "My setup", "Ongoing projects", "Sources"];
+const CHAPTERS = ["Principles", "Workspace", "Discover and define", "Structure and explore", "Design and build", "Check and fix", "Ship and share", "My setup", "Ongoing projects", "Sources"];
 export const meta = {
   title: "The playbook",
-  label: "A card index box with thirteen cards, one for each chapter. The chosen card rises above the others.",
+  label: "A card index box with ten cards, one for each chapter. The chosen card rises above the others.",
   control: "Chapter",
   keys: [],
-  min: 1, max: 13, start: 5, tour: [5, 6, 7, 8, 9, 10, 11, 12, 13, 1, 2, 3, 4], pace: 2,
+  min: 1, max: 10, start: 3, tour: [3, 4, 5, 6, 7, 8, 9, 10, 1, 2], pace: 2,
   say: (v) => { const n = Math.round(v); return `${n}. ${CHAPTERS[n - 1]}`; },
 };
 

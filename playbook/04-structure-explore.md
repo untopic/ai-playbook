@@ -1,6 +1,6 @@
 ---
 title: Structure and explore
-order: 7
+order: 4
 summary: Map the flow, then make many rough versions in real code and keep two or three.
 figure: carousel
 ---
@@ -59,18 +59,6 @@ If the prototype surprised you, go back to the brief. Finding out that the probl
 
 **A person chooses the direction.** Ask Claude to argue against your favourite before you commit.
 
-## In short
-
-- [ ] The flow exists as text, with its failure cases.
-- [ ] The options differ in principle.
-- [ ] Prototypes use real components and untidy data.
-- [ ] Somebody outside the team tried a task.
-- [ ] Each dropped option has a one-line reason.
-
-## Try it
-
-**60 minutes.** Take one screen from your product. Ask for ten principles in one line each, build two of them behind a switcher, and show both to a colleague with a task to finish. Write down what surprised you.
-
 ## Skills for this stage
 
-`layers-interaction-flow` | `layers-surface` | `prototype` | `design-dna`. Links are in [chapter 11](11-my-setup.md).
+`layers-interaction-flow` | `layers-surface` | `prototype` | `design-dna`. Links are in [chapter 8](08-my-setup.md).

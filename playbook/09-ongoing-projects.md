@@ -1,6 +1,6 @@
 ---
 title: Ongoing projects
-order: 12
+order: 9
 summary: The setup is done. Decide what stays with you, what travels between projects, and what belongs to one project only.
 figure: trays
 ---
@@ -63,7 +63,7 @@ The skill row catches people out. If a teammate improves the project's `state-ch
 
 ## Start the next project in 20 minutes
 
-1. Add your plugin to the project. This command records it in `.claude/settings.json`, and each teammate runs it once too. [Chapter 10](10-ship-share.md#package-it) shows how to add the marketplace first.
+1. Add your plugin to the project. This command records it in `.claude/settings.json`, and each teammate runs it once too. [Chapter 7](07-ship-share.md#package-it) shows how to add the marketplace first.
 
    ```bash
    claude plugin install ai-playbook@ai-playbook --scope project
@@ -113,15 +113,3 @@ Some things stay in the project even when copying them would save time: customer
 ## The decision
 
 **You decide what moves up.** Claude can suggest that a correction belongs in a file. You choose which file, because you know the other projects.
-
-## In short
-
-- [ ] Your general `CLAUDE.md` is short, and every line is true in every project.
-- [ ] Reusable skills hold a method and read the facts from the project.
-- [ ] The brief, the decisions and `DESIGN.md` were written for this project.
-- [ ] No skill exists twice under the same name.
-- [ ] Nothing private left the project.
-
-## Try it
-
-**20 minutes.** Open the `CLAUDE.md` of a project you work on now and mark each line G, R or S, for general, reusable or specific. Move the G lines to `~/.claude/CLAUDE.md`, turn one R into a skill, and leave the rest where it is.

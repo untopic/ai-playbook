@@ -1,11 +1,11 @@
 ---
 title: My setup
-order: 11
+order: 8
 summary: The skills I work with. Thirty I recommend, in the order the work happens, and how to install them.
 figure: cabinet
 ---
 
-This is the setup behind the first ten chapters. I have 344 skills and commands installed, which is far more than anyone needs. Thirty of them do most of the work, and you could start with five.
+This is the setup behind the first seven chapters. I have 344 skills and commands installed, which is far more than anyone needs. Thirty of them do most of the work, and you could start with five.
 
 ## Start with five
 
@@ -108,7 +108,3 @@ The machines at the top of each chapter are made with [`anatomy`](https://github
 ## Everything else
 
 The [full inventory](../ai-skills.md) lists every skill I have installed, grouped by the kind of work, with a link to each source. It was taken on 13 December 2026.
-
-## Try it
-
-**20 minutes.** Install two skills from the list, one for a step you enjoy and one for a step you avoid. Use both on real work this week. Keep whichever changed the result.

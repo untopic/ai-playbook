@@ -1,6 +1,6 @@
 ---
 title: Design and build
-order: 8
+order: 5
 summary: Turn the chosen direction into finished screens and code, with every state covered and no more than the job needs.
 figure: tracer
 ---
@@ -15,7 +15,7 @@ Read the plan for size. If it adds a library, a new pattern or an option nobody 
 
 ## Design with the system
 
-Give Claude the real source. With the Figma connection it can read the frame, its variables and its components. With [`DESIGN.md`](05-design-md.md) it knows what they are for. A screenshot alone leaves it guessing at every value.
+Give Claude the real source. With the Figma connection it can read the frame, its variables and its components. With [`DESIGN.md`](02-workspace.md#designmd) it knows what they are for. A screenshot alone leaves it guessing at every value.
 
 Work in small rounds with specific notes:
 
@@ -64,18 +64,6 @@ Ask Claude to run the page, look at it and compare it with the design before it 
 
 **A person says what finished means**, before the work starts. Write it in the brief: which states, which screen sizes, which checks.
 
-## In short
-
-- [ ] The plan names the files, the reused components and anything new.
-- [ ] Claude worked from the real design source, not a screenshot.
-- [ ] Every component has its full set of states.
-- [ ] Nothing was added that the brief didn't ask for.
-- [ ] Claude looked at the running page before saying it was done.
-
-## Try it
-
-**45 minutes.** Choose one component you shipped recently and run `state-check` on it. Build the missing state that people are most likely to see.
-
 ## Skills for this stage
 
-`impeccable` | `figma-generate-library` | `design-critique` | `figma-code-connect` | `figma-design-to-code` | `emil-design-eng` | `mobile-native` | `pick-ui-library` | `animate` | `find-animation-opportunities` | `ux-copy`. Links are in [chapter 11](11-my-setup.md).
+`impeccable` | `figma-generate-library` | `design-critique` | `figma-code-connect` | `figma-design-to-code` | `emil-design-eng` | `mobile-native` | `pick-ui-library` | `animate` | `find-animation-opportunities` | `ux-copy`. Links are in [chapter 8](08-my-setup.md).

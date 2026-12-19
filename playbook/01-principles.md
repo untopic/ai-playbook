@@ -49,7 +49,7 @@ Some things are never traded for speed: safety, consent, privacy and accessibili
 
 ## Write down what you repeat
 
-If you correct the same thing twice, it belongs in a file. A fact about the project goes in `CLAUDE.md`. A procedure becomes a skill. A visual rule goes in `DESIGN.md`. A rule that can never be broken becomes a hook or a permission, because Claude Code enforces those itself. The next four chapters cover these files.
+If you correct the same thing twice, it belongs in a file. A fact about the project goes in `CLAUDE.md`. A procedure becomes a skill. A visual rule goes in `DESIGN.md`. A rule that can never be broken becomes a hook or a permission, because Claude Code enforces those itself. [Chapter 2](02-workspace.md) covers these files.
 
 ## The whole loop
 
@@ -57,20 +57,8 @@ The stages below are a map. You will jump back, often from a prototype to the pr
 
 | Stage | Claude prepares | You decide | Chapter |
 |---|---|---|---|
-| Discover and define | Research themes, competitor notes, a draft brief | Which problem is worth solving | [6](06-discover-define.md) |
-| Structure and explore | Flows, edge cases, many rough versions | Which direction to take | [7](07-structure-explore.md) |
-| Design and build | Screens, components, states, code | What finished means | [8](08-design-build.md) |
-| Check and fix | Test results, accessibility findings, root causes | Whether it is good enough | [9](09-check-fix.md) |
-| Ship and share | Pull request, decision notes, reusable files | Whether it ships | [10](10-ship-share.md) |
-
-## In short
-
-- [ ] The decision points are named, and each has a person.
-- [ ] The brief has a job, a reason, rules and a finish line.
-- [ ] Claude has at least one check it can run by itself.
-- [ ] You asked for options before you asked for polish.
-- [ ] Anything you said twice is now in a file.
-
-## Try it
-
-**15 minutes.** Take a task you are about to start. Write the four-part brief, one short paragraph each, then ask Claude to list what is still unclear before it does anything. Count the questions that would have turned into rework.
+| Discover and define | Research themes, competitor notes, a draft brief | Which problem is worth solving | [3](03-discover-define.md) |
+| Structure and explore | Flows, edge cases, many rough versions | Which direction to take | [4](04-structure-explore.md) |
+| Design and build | Screens, components, states, code | What finished means | [5](05-design-build.md) |
+| Check and fix | Test results, accessibility findings, root causes | Whether it is good enough | [6](06-check-fix.md) |
+| Ship and share | Pull request, decision notes, reusable files | Whether it ships | [7](07-ship-share.md) |

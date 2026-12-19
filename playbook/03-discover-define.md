@@ -1,6 +1,6 @@
 ---
 title: Discover and define
-order: 6
+order: 3
 summary: Use Claude to get through more evidence, then choose the problem yourself and write it down.
 figure: affinity
 ---
@@ -71,18 +71,6 @@ Save the brief in the project, then start the next stage in a fresh session that
 
 **A person chooses the problem.** Claude can rank opportunities and argue for each one. It doesn't know which customer you promised something to last week.
 
-## In short
-
-- [ ] Every theme has a count, quotes and a source you checked.
-- [ ] You wrote down what the evidence can't tell you.
-- [ ] Solutions have been turned back into needs.
-- [ ] The brief fits on a page and includes a finish line and a guardrail.
-- [ ] One named person agreed the problem.
-
-## Try it
-
-**30 minutes.** Take a feature already on your roadmap. Ask Claude to interview you about it, one question at a time. Notice the first question you can't answer, because that is your next piece of research.
-
 ## Skills for this stage
 
-`layers-user-needs` | `user-research` | `competitive-brief` | `synthesize-research` | `grill-me` | `write-spec`. Links are in [chapter 11](11-my-setup.md).
+`layers-user-needs` | `user-research` | `competitive-brief` | `synthesize-research` | `grill-me` | `write-spec`. Links are in [chapter 8](08-my-setup.md).

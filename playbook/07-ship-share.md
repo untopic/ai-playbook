@@ -1,6 +1,6 @@
 ---
 title: Ship and share
-order: 10
+order: 7
 summary: Get the work merged safely, learn from it, and turn one person's setup into something the whole team uses.
 figure: gates
 ---
@@ -65,18 +65,6 @@ Measure what changes for people: time from idea to a tested prototype, review ti
 
 **A person ships it.** Their name is on the merge.
 
-## In short
-
-- [ ] Every change went through a pull request that a person read.
-- [ ] The description says what was checked and what wasn't.
-- [ ] You know how to turn it off.
-- [ ] Two weeks later, someone compares the result with the brief.
-- [ ] Shared files have an owner and a review date.
-
-## Try it
-
-**30 minutes.** Ask three colleagues what they paste into Claude most often. Turn the most common answer into a skill in your repository, and do one real task with it beside the person who suggested it.
-
 ## Skills for this stage
 
-`handoff` | `to-tickets` | `humanizer`. Links are in [chapter 11](11-my-setup.md).
+`handoff` | `to-tickets` | `humanizer`. Links are in [chapter 8](08-my-setup.md).

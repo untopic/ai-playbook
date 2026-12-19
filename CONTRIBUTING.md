@@ -16,7 +16,7 @@ Open an issue first if you want to add a chapter, a skill or an agent. Describe 
 - Plain words and short sentences, for a reader who may not write code.
 - Advice you have tried. Say where it stops working.
 - Claude Code facts that match the [official docs](https://code.claude.com/docs), with a link.
-- Other people's ideas in your own words, with a credit in [Sources](playbook/13-sources.md). Don't paste from articles.
+- Other people's ideas in your own words, with a credit in [Sources](playbook/10-sources.md). Don't paste from articles.
 
 Each chapter starts with five fields. The website won't build without the first four:
 

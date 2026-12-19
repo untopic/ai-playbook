@@ -1,6 +1,6 @@
 ---
 title: Check and fix
-order: 9
+order: 6
 summary: Building got faster and reviewing didn't. Make the checks automatic, the reviewer independent and the evidence visible.
 figure: dial
 ---
@@ -68,18 +68,6 @@ After two failed fixes, stop. The session is now full of wrong theories. Write d
 
 **A person decides whether it is good enough.** A list of passed checks tells you nothing is obviously broken. Whether the thing is clear, useful and worth people's time is still your call.
 
-## In short
-
-- [ ] Claude can run the checks without you.
-- [ ] Someone tried to break it with extreme content.
-- [ ] Accessibility had an automated pass and a human one.
-- [ ] The reviewer didn't write the code.
-- [ ] Every "done" came with evidence and a list of what wasn't checked.
-
-## Try it
-
-**30 minutes.** Take the last thing you finished. Ask a fresh session to break it using the prompt above. Fix the worst finding at its cause.
-
 ## Skills for this stage
 
-`break-ui` | `accessibility-review` | `review-animations` | `verification-before-completion` | `systematic-debugging`. Links are in [chapter 11](11-my-setup.md).
+`break-ui` | `accessibility-review` | `review-animations` | `verification-before-completion` | `systematic-debugging`. Links are in [chapter 8](08-my-setup.md).

@@ -40,9 +40,9 @@ for (const path of files) {
     if (!existsSync(join(root, dirname(path), target))) problems.push(`${path}: broken link to ${target}`);
 }
 
-// The recommended list in chapter 11 has to match the inventory
+// The recommended list in chapter 8 has to match the inventory
 const links = (text) => [...text.matchAll(/^\|.*?\[`[^`]+`\]\(([^)]+)\).*\| (?:Core|Extra) \|$/gm)].map((match) => match[1]).join("\n");
-if (links(read("playbook/11-my-setup.md")) !== links(read("ai-skills.md"))) problems.push("playbook/11-my-setup.md: the recommended skills differ from ai-skills.md");
+if (links(read("playbook/08-my-setup.md")) !== links(read("ai-skills.md"))) problems.push("playbook/08-my-setup.md: the recommended skills differ from ai-skills.md");
 
 if (problems.length) { console.error(problems.join("\n")); process.exit(1); }
 console.log(`OK: ${chapters.length} chapters, ${skills.length} skills, ${agents.length} agents`);

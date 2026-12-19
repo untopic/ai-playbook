@@ -1,6 +1,6 @@
 ---
 title: Sources
-order: 13
+order: 10
 summary: The articles, guides and projects behind this playbook.
 ---
 
@@ -46,4 +46,4 @@ The ideas here come from people who shared how they work. I put them in my own w
 
 ## Skills
 
-Thanks to the people who publish the skills in [chapter 11](11-my-setup.md): [Emil Kowalski](https://github.com/emilkowalski/skills), [Matt Pocock](https://github.com/mattpocock/skills), [Jamie Mill](https://github.com/jamiemill/layers-skills), [Jesse Vincent](https://github.com/obra/superpowers), [Anthropic](https://github.com/anthropics/knowledge-work-plugins), [Figma](https://github.com/figma/mcp-server-guide), [Paul Bakaus](https://github.com/pbakaus/impeccable), [zanwei](https://github.com/zanwei/design-dna), [blader](https://github.com/blader/humanizer), [Dietrich Gebert](https://github.com/DietrichGebert/ponytail) and [Ryan](https://github.com/wheresryan22/anatomy).
+Thanks to the people who publish the skills in [chapter 8](08-my-setup.md): [Emil Kowalski](https://github.com/emilkowalski/skills), [Matt Pocock](https://github.com/mattpocock/skills), [Jamie Mill](https://github.com/jamiemill/layers-skills), [Jesse Vincent](https://github.com/obra/superpowers), [Anthropic](https://github.com/anthropics/knowledge-work-plugins), [Figma](https://github.com/figma/mcp-server-guide), [Paul Bakaus](https://github.com/pbakaus/impeccable), [zanwei](https://github.com/zanwei/design-dna), [blader](https://github.com/blader/humanizer), [Dietrich Gebert](https://github.com/DietrichGebert/ponytail) and [Ryan](https://github.com/wheresryan22/anatomy).
