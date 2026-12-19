@@ -1,6 +1,6 @@
 # Product Design Engineering AI Playbook
 
-A guide to using Claude Code across product design and engineering, with the skills, agents and templates to go with it.
+A guide to designing and building digital products with Claude Code, with the skills, agents and templates to go with it.
 
 **The AI suggests, you decide.** Everything here follows from that.
 

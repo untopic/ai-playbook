@@ -73,6 +73,15 @@ Leave out anything Claude could find by reading the project. Stay under 200 line
 - src/legacy is live, but don't copy its patterns.
 ```
 
+**Already have an `AGENTS.md`?** Other coding tools read `AGENTS.md` the way Claude Code reads `CLAUDE.md`. Claude Code reads it only when there is no `CLAUDE.md`. To keep one set of instructions, start `CLAUDE.md` with an import and add Claude-only lines below it. Don't confuse it with agent files, which are covered below.
+
+```markdown
+@AGENTS.md
+
+## Claude Code
+- Use plan mode for changes under src/billing.
+```
+
 ## SKILL.md
 
 **What it is.** A folder with a `SKILL.md` file inside. It holds a procedure you would otherwise paste into the chat again and again, such as how your team reviews a screen.
