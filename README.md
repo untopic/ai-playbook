@@ -10,15 +10,15 @@ A guide to designing and building digital products with Claude Code, with the sk
 
 | | Chapter | What it covers |
 |---|---|---|
-| 1 | [Principles](playbook/01-principles.md) | Six habits, and the whole loop on one page |
+| 1 | [Principles](playbook/01-principles.md) | Six habits and the whole loop on one page |
 | 2 | [Workspace](playbook/02-workspace.md) | `CLAUDE.md`, skills, agents, `DESIGN.md`, connections and commands |
 | 3 | [Discover and define](playbook/03-discover-define.md) | Evidence, interviews and the brief |
 | 4 | [Structure and explore](playbook/04-structure-explore.md) | Flows, options and prototypes |
 | 5 | [Design and build](playbook/05-design-build.md) | Screens, states and less code |
 | 6 | [Check and fix](playbook/06-check-fix.md) | Reviews, accessibility and debugging |
-| 7 | [Ship and share](playbook/07-ship-share.md) | Pull requests, and bringing the team along |
-| 8 | [My setup](playbook/08-my-setup.md) | Thirty skills I recommend, and how to install them |
-| 9 | [Ongoing projects](playbook/09-ongoing-projects.md) | What is general, what you reuse, and what belongs to one project |
+| 7 | [Ship and share](playbook/07-ship-share.md) | Pull requests and bringing the team along |
+| 8 | [My setup](playbook/08-my-setup.md) | Thirty skills I recommend and how to install them |
+| 9 | [Ongoing projects](playbook/09-ongoing-projects.md) | What is general, what you reuse and what belongs to one project |
 | 10 | [Sources](playbook/10-sources.md) | The articles and projects behind each chapter |
 
 Short of time? Read 1, then 3, 4 and 5.
@@ -40,7 +40,7 @@ npx skills add untopic/ai-playbook
 
 | Skill | Use it to |
 |---|---|
-| [`frame-brief`](skills/frame-brief/SKILL.md) | Get interviewed, and end with a one-page brief |
+| [`frame-brief`](skills/frame-brief/SKILL.md) | Get interviewed and end with a one-page brief |
 | [`write-design-md`](skills/write-design-md/SKILL.md) | Write a `DESIGN.md` from your real code |
 | [`state-check`](skills/state-check/SKILL.md) | Find the states a screen is missing |
 

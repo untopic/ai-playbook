@@ -9,18 +9,18 @@ This is the stage where a fast start does the most damage. A convincing prototyp
 
 ## Collect the evidence
 
-Give Claude the raw material: interview transcripts, support tickets, survey answers, analytics, past decisions. It is good at reading all of it without getting bored, and at finding the interview that disagrees with the others.
+Give Claude the raw material: interview transcripts, support tickets, survey answers, analytics, past decisions. It is good at reading all of it without getting bored and at finding the interview that disagrees with the others.
 
 Ask for themes with their evidence attached:
 
 ```text
 Read every transcript in docs/research. Group what people said into
 themes. For each theme give the number of people, two exact quotes with
-the file they came from, and anything that contradicts it. Finish with
+the file they came from and anything that contradicts it. Finish with
 what these interviews can't tell us.
 ```
 
-Then check the quotes. A model can tidy a sentence or merge two people into one. Ask the [evidence-checker agent](../agents/evidence-checker.md) to find every quote and number in its source, and drop what it can't find.
+Then check the quotes. A model can tidy a sentence or merge two people into one. Ask the [evidence-checker agent](../agents/evidence-checker.md) to find every quote and number in its source and drop what it can't find.
 
 What Claude can't give you is the research that hasn't happened. It can help plan interviews and write the discussion guide. A synthetic user tells you what is likely to be said, which is the part you already knew.
 
@@ -36,7 +36,7 @@ Requests often arrive as solutions. "Add a dashboard" might mean "I can't tell w
 |---|---|
 | Goal | What changes if this works? |
 | Need | What is the person trying to do? |
-| Constraint | What can't move, and who says so? |
+| Constraint | What can't move and who says so? |
 | Preference | Would anyone object if we did it differently? |
 
 Claude is useful here as a sceptic. Ask it which of your constraints are really preferences.
@@ -51,16 +51,16 @@ vague answers. Stop when you could write the brief without guessing,
 then write it to docs/brief.md.
 ```
 
-The `frame-brief` skill in this playbook does this, and Matt Pocock's `grill-me` is a tougher version.
+The `frame-brief` skill in this playbook does this and Matt Pocock's `grill-me` is a tougher version.
 
 ## Write the brief
 
 Keep it to one page. [The template](../templates/brief.md) has these parts:
 
-1. **Problem:** who has it, when, and what it costs them.
-2. **Evidence:** what you know, with sources, and what you are assuming.
+1. **Problem:** who has it, when and what it costs them.
+2. **Evidence:** what you know, with sources and what you are assuming.
 3. **Outcome:** the change you expect and how you will measure it.
-4. **Limits:** what is out of scope, and what can't be traded away.
+4. **Limits:** what is out of scope and what can't be traded away.
 5. **Finish line:** what has to be true to call it done.
 
 Add a guardrail measure beside the target. If you want faster sign-up, also watch how many people finish and how many come back confused.

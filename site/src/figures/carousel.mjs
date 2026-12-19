@@ -6,7 +6,7 @@ export const meta = {
   title: "The variant turntable",
   label: "A turntable holds ten different layouts. Each one turns to the same viewing frame in front. Three are raised to show they were kept.",
   control: "Version in the viewing frame",
-  caption: "Look at every version in the same frame, with the same content. Keep two or three, and write down why the others went.",
+  caption: "Look at every version in the same frame, with the same content. Keep two or three and write down why the others went.",
   keys: [{ mark: "lit", label: "In the frame now" }, { mark: "raised", label: "Raised versions are kept" }],
   min: 1, max: 10, start: 4, tour: [4, 5, 6, 7, 8, 9, 10, 1, 2, 3], pace: 1.9,
   say: (v) => { const n = Math.round(v); return `Version ${n} of 10, ${KEPT.filter((i) => i < n - 1).length} kept so far`; },

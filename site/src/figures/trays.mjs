@@ -4,7 +4,7 @@ import { bench, smooth } from "./kit/bench.mjs";
 const OWN = ["brief", "design system", "decisions"];
 export const meta = {
   title: "The project bench",
-  label: "A bench with three trays, one for each project, and a fixed panel along the back. A caddy of tools slides on a rail and stops behind one tray at a time.",
+  label: "A bench with three trays, one for each project and a fixed panel along the back. A caddy of tools slides on a rail and stops behind one tray at a time.",
   control: "Project in hand",
   caption: "The panel at the back is your general setup. The tools travel. What is in a tray stays in that project.",
   keys: [{ mark: "lit", label: "Reusable, moves with you" }, { mark: "raised", label: "Specific, stays in its tray" }],
@@ -21,7 +21,7 @@ const panel = box(-168, -90, 336, 7, 0, 52, { r: 2, bevel: 0.8 }) +
   box(-174, -94, 6, 16, 0, 56) + box(168, -94, 6, 16, 0, 56);
 const bed = b.base + panel + rails(-164, 328, [-56, -34]) + box(-168, -62, 4, 34, 0, 9) + box(164, -62, 4, 34, 0, 9);
 
-// Each project holds something different, and more of it while it is in hand
+// Each project holds something different and more of it while it is in hand
 const work = [
   (x, h) => [[-30, 16, 32, 42, 24], [8, 16, 24, 18, 12], [8, 40, 24, 18, 17]].map(([dx, y, w, d, z]) =>
     box(x + dx, y, w, d, 3, z * h, { tone: "hi" }) + [5, 9].map((dy, i) => L(k.lineOnTop([x + dx + 4, y + dy], [x + dx + w - [4, 10][i], y + dy], 3 + z * h, P), "mid", { free: true })).join("")).join(""),

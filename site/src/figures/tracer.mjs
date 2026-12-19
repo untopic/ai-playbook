@@ -5,7 +5,7 @@ const STATES = ["default", "hover", "focus", "active", "disabled", "loading", "e
 const PITCH = 46;
 export const meta = {
   title: "The copying machine",
-  label: "A carriage crosses a bed with two rows. The rear head follows seven drawn states of a button, and the front head builds each matching part.",
+  label: "A carriage crosses a bed with two rows. The rear head follows seven drawn states of a button and the front head builds each matching part.",
   control: "States built",
   caption: "Every state in the drawing gets a part. If the drawing skips one, the machine has nothing to follow.",
   keys: [{ mark: "lit", label: "The part being built" }, { mark: "flat", label: "The drawing it follows" }],

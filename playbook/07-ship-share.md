@@ -1,11 +1,11 @@
 ---
 title: Ship and share
 order: 7
-summary: Get the work merged safely, learn from it, and turn one person's setup into something the whole team uses.
+summary: Get the work merged safely, learn from it and turn one person's setup into something the whole team uses.
 figure: gates
 ---
 
-Shipping has two audiences: the people who use the product, and the colleagues who will use what you learned. This chapter covers both.
+Shipping has two audiences: the people who use the product and the colleagues who will use what you learned. This chapter covers both.
 
 ## Keep the gates
 
@@ -27,7 +27,7 @@ Then read the diff yourself before you ask anyone else to. You are the author, w
 
 ## Decide how to undo it
 
-Before release, answer three questions. How do we turn this off? Who notices if it goes wrong? What number tells us it worked? Put risky changes behind a flag, and keep deploys and messages to customers in human hands.
+Before release, answer three questions. How do we turn this off? Who notices if it goes wrong? What number tells us it worked? Put risky changes behind a flag and keep deploys and messages to customers in human hands.
 
 ## Learn something
 
@@ -41,12 +41,12 @@ Most teams have one person with a great setup and many people pasting prompts fr
 - **Put it in the repository.** Skills, agents and `DESIGN.md` get versions, reviews and owners like the rest of the product.
 - **Write for the person who knows least.** If the setup guide assumes a terminal, half the design team is already out.
 - **Show it.** Ten minutes doing a real task with someone beats a page of documentation.
-- **Reserve engineering time.** Shared tools need maintenance, and good intentions won't cover it.
+- **Reserve engineering time.** Shared tools need maintenance and good intentions won't cover it.
 - **Leave some things alone.** If a job is quick and pleasant by hand, keep it that way.
 
 ## Package it
 
-Once several people copy the same files, turn them into a plugin. A plugin puts skills, agents and hooks in one install, and one update reaches everybody. This repository is one:
+Once several people copy the same files, turn them into a plugin. A plugin puts skills, agents and hooks in one install and one update reaches everybody. This repository is one:
 
 ```text
 /plugin marketplace add untopic/ai-playbook
@@ -57,7 +57,7 @@ To build your own, add `.claude-plugin/plugin.json` beside your `skills/` and `a
 
 ## Give every file an owner
 
-Shared instructions go stale, and Claude follows stale ones faithfully. For each shared file, record who owns it and when it was last checked. Delete what nobody used this quarter.
+Shared instructions go stale and Claude follows stale ones faithfully. For each shared file, record who owns it and when it was last checked. Delete what nobody used this quarter.
 
 Measure what changes for people: time from idea to a tested prototype, review time, problems found after release. The number of prompts or lines of code says very little.
 

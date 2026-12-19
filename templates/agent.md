@@ -16,6 +16,6 @@ You have not seen the conversation that led here. Start from the files you are g
 Report back with:
 
 - [What you found, most important first, with the file and line or the source.]
-- What you could not check, and why.
+- What you could not check and why.
 
 If there is nothing to report, say so plainly. Do not invent findings.

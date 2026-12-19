@@ -21,7 +21,7 @@ Done when every row is marked handled, missing, broken or not applicable.
 | Error | Says what happened and what to do next. Keeps what the person typed. |
 | Partial | Some data arrived and some failed. |
 | Extreme content | Longest real name, largest number, one item, thousands of items, missing image. |
-| Small screen and 200% zoom | Nothing is cut off, and nothing scrolls sideways except wide tables. |
+| Small screen and 200% zoom | Nothing is cut off and nothing scrolls sideways except wide tables. |
 | No permission or signed out | Says so, instead of showing an empty page. |
 
-Report only. Offer to fix the top three, and wait for an answer.
+Report only. Offer to fix the top three and wait for an answer.

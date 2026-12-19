@@ -1,4 +1,4 @@
-// What every machine shares: the camera, a heavy base on feet, and the small parts it is built from.
+// What every machine shares: the camera, a heavy base on feet and the small parts it is built from.
 import * as k from "./iso-kit.mjs";
 
 export const WIDTH = 640;
@@ -38,7 +38,7 @@ export function bench(plate, reach = [], { azimuth = 45, elevation = 30, pad = 2
     const [nx, ny] = [((y1 - y0) / length) * (width / 2), (-(x1 - x0) / length) * (width / 2)];
     return S(k.extrude([[x0 + nx, y0 + ny], [x1 + nx, y1 + ny], [x1 - nx, y1 - ny], [x0 - nx, y0 - ny]], z, h, P, { convex: true }), style);
   };
-  // Marks on an upright face that looks towards +y: a window, and the rule lines that stand for text
+  // Marks on an upright face that looks towards +y: a window and the rule lines that stand for text
   const windowOn = (x, y, z, w, h, tone = "lo") => L(k.pathOf([[x, y, z], [x + w, y, z], [x + w, y, z + h], [x, y, z + h]].map(at), true), tone);
   const rulesOn = (x, y, z, widths, gap = 3, tone = "lo") => widths.map((w, i) => L(k.segment([x, y, z - i * gap], [x + w, y, z - i * gap], P), tone, { free: true })).join("");
   // A printed label plate: the rule lines stand for text

@@ -122,7 +122,7 @@ Structure, usability and evidence, before visual form.
 
 ## Visual design and art direction
 
-Setting the look, and raising the quality of an interface.
+Setting the look and raising the quality of an interface.
 
 | Skill | What it does | Repository |
 |---|---|---|
@@ -180,12 +180,12 @@ Reading from and writing to Figma, FigJam and Slides.
 
 ## Motion and interaction
 
-Deciding what should move, building it, and checking it.
+Deciding what should move, building it and checking it.
 
 | Skill | What it does | Repository |
 |---|---|---|
 | [`animate:animate`](https://github.com/emilkowalski/skills/tree/main/skills/animate) | Build an animation from scratch, with decisions in the right order | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
-| [`find-animation-opportunities:find-animation-opportunities`](https://github.com/emilkowalski/skills/tree/main/skills/find-animation-opportunities) | Find what should animate, and reject what shouldn't | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
+| [`find-animation-opportunities:find-animation-opportunities`](https://github.com/emilkowalski/skills/tree/main/skills/find-animation-opportunities) | Find what should animate and reject what shouldn't | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
 | [`improve-animations:improve-animations`](https://github.com/emilkowalski/skills/tree/main/skills/improve-animations) | Audit a codebase's motion and write improvement plans | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
 | [`review-animations:review-animations`](https://github.com/emilkowalski/skills/tree/main/skills/review-animations) † | Review motion code against a high craft bar | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
 | [`animation-performance:animation-performance`](https://github.com/emilkowalski/skills/tree/main/skills/animation-performance) | Find and fix janky or frame-dropping animation | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
@@ -455,7 +455,7 @@ These come with the app and are not installed from a repository.
 
 ## Not active in Claude Code everywhere
 
-**For other coding agents.** These sit in `~/.agents/skills`, which Claude Code does not load: [`find-skills`](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) (find skills to install), [`frontend-design`](https://github.com/anthropics/skills/tree/main/skills/frontend-design) (distinctive frontend design), and a second copy of `humanizer`.
+**For other coding agents.** These sit in `~/.agents/skills`, which Claude Code does not load: [`find-skills`](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) (find skills to install), [`frontend-design`](https://github.com/anthropics/skills/tree/main/skills/frontend-design) (distinctive frontend design) and a second copy of `humanizer`.
 
 **Only inside the OpenMontage project.** 49 video, audio, animation and 3D skills that Claude Code loads when you work in [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage): `acestep`, `agents`, `ai-video-gen`, `avatar-video`, `azure-speech-to-text`, `azure-text-to-speech`, `beautiful-mermaid`, `bfl-api`, `create-video`, `d3-viz`, `elevenlabs`, `faceswap`, `ffmpeg`, `flux-best-practices`, `framer-motion`, `heygen`, `lottie-bodymovin`, `ltx2`, `manim-composer`, `manimce-best-practices`, `manimgl-best-practices`, `music`, `playwright-recording`, `remotion`, `remotion-best-practices`, `setup-api-key`, `sound-effects`, `speech-to-text`, `tailwind-design-system`, `text-to-speech`, `threejs-animation`, `threejs-fundamentals`, `threejs-geometry`, `threejs-interaction`, `threejs-lighting`, `threejs-loaders`, `threejs-materials`, `threejs-postprocessing`, `threejs-shaders`, `threejs-textures`, `vercel-composition-patterns`, `vercel-react-best-practices`, `video-download`, `video-edit`, `video-translate`, `video-understand`, `video_toolkit`, `visual-style`, `web-design-guidelines`.
 
@@ -493,5 +493,5 @@ These come with the app and are not installed from a repository.
 - **PostHog:** the skills are no longer on the main branch, so links point to the commit pinned by the Claude plugin marketplace.
 - **anatomy:** the link goes to the original. There is also a fork at [untopic/anatomy](https://github.com/untopic/anatomy).
 - **Versions:** links otherwise open the latest version, which can differ from the installed one.
-- **Duplicates:** `humanizer` is installed both as a plugin and through the Claude account, and is listed once.
-- **Cleaned up on 13 December 2026:** six old local `figma-*` copies were replaced by the Figma plugin's own versions. `design-taste-frontend` replaces its `-v1` and `-v2-experimental` versions, and `gpt-taste`, `high-end-visual-design` and `redesign-existing-projects` give way to `impeccable` and `design-taste-frontend`.
+- **Duplicates:** `humanizer` is installed both as a plugin and through the Claude account and is listed once.
+- **Cleaned up on 13 December 2026:** six old local `figma-*` copies were replaced by the Figma plugin's own versions. `design-taste-frontend` replaces its `-v1` and `-v2-experimental` versions and `gpt-taste`, `high-end-visual-design` and `redesign-existing-projects` give way to `impeccable` and `design-taste-frontend`.

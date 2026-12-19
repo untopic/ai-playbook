@@ -3,7 +3,7 @@ import { bench, smooth } from "./kit/bench.mjs";
 
 export const meta = {
   title: "The three gates",
-  label: "A carriage holding one change moves along a rail through three gates: automatic checks, review, and merge. Each gate lifts only after the one before it.",
+  label: "A carriage holding one change moves along a rail through three gates: automatic checks, review and merge. Each gate lifts only after the one before it.",
   control: "Gates passed",
   caption: "The gates always open in this order. Machines can open the first. A person opens the last.",
   keys: [{ mark: "lit", label: "Your change" }, { mark: "raised", label: "Checks, review, merge" }],

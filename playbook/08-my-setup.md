@@ -1,11 +1,11 @@
 ---
 title: My setup
 order: 8
-summary: The skills I work with. Thirty I recommend, in the order the work happens, and how to install them.
+summary: The skills I work with. Thirty I recommend, in the order the work happens and how to install them.
 figure: cabinet
 ---
 
-This is the setup behind the first seven chapters. I have 344 skills and commands installed, which is far more than anyone needs. Thirty of them do most of the work, and you could start with five.
+This is the setup behind the first seven chapters. I have 344 skills and commands installed, which is far more than anyone needs. Thirty of them do most of the work and you could start with five.
 
 ## Start with five
 

@@ -6,7 +6,7 @@ export const meta = {
   title: "The sorting table",
   label: "A table with twelve interview notes in a loose tray on the left. The notes are lifted one at a time into four trays, one for each theme. The largest theme holds five notes.",
   control: "Notes sorted",
-  caption: "Every note keeps its source while it moves. The count shows where the evidence is, and you decide what it means.",
+  caption: "Every note keeps its source while it moves. The count shows where the evidence is and you decide what it means.",
   keys: [{ mark: "lit", label: "The largest theme" }, { mark: "raised", label: "One note from one person" }],
   min: 0, max: 12, start: 8, tour: [8, 10, 12, 0, 3, 6], pace: 2.6,
   say: (v) => { const n = Math.round(v); return `${n} of 12 notes sorted, ${THEME.slice(0, n).filter((t) => t === 0).length} in the largest theme`; },

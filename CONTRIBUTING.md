@@ -46,6 +46,6 @@ Sources stays last, so give it the next number when you add a chapter.
 node scripts/check.mjs
 ```
 
-It checks the chapter fields, skill and agent names, and links between files. If you changed the website, also run `npm run build` in `site/`.
+It checks the chapter fields, skill and agent names and links between files. If you changed the website, also run `npm run build` in `site/`.
 
 By contributing you agree that your work is shared under the [MIT licence](LICENSE).

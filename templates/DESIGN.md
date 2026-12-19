@@ -76,7 +76,7 @@ Quiet and editorial. The content is the loudest thing on the page. People come h
 
 ## Colors
 
-- **Primary** marks the one action we want people to take. One dark button on a white page needs no colour to stand out. Use it once per view, and never for decoration or headings.
+- **Primary** marks the one action we want people to take. One dark button on a white page needs no colour to stand out. Use it once per view and never for decoration or headings.
 - **Surface raised** separates a group from the page. Use it instead of a shadow. Don't put one raised surface inside another.
 - **Muted** is for supporting text such as dates and captions. Don't use it for anything a person needs in order to finish a task.
 - **Error** means something failed and the person has to act. Always pair it with words. Never use it for emphasis.

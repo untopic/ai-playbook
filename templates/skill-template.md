@@ -24,5 +24,5 @@ Before you share it:
 - The folder name matches `name`.
 - Long reference material is in its own file, with a line above saying when to read it.
 - If it has side effects, add `disable-model-invocation: true` so only a person can start it.
-- You ran three real requests with it and without it, and it helped.
+- You ran three real requests with it and without it and it helped.
 -->

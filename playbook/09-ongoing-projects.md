@@ -1,11 +1,11 @@
 ---
 title: Ongoing projects
 order: 9
-summary: The setup is done. Decide what stays with you, what travels between projects, and what belongs to one project only.
+summary: The setup is done. Decide what stays with you, what travels between projects and what belongs to one project only.
 figure: trays
 ---
 
-A setup is never finished. Each project teaches you something, and the question is where to write it down. Put it too high and it gets in the way of other work. Put it too low and you explain it again next month.
+A setup is never finished. Each project teaches you something and the question is where to write it down. Put it too high and it gets in the way of other work. Put it too low and you explain it again next month.
 
 ## Know the three layers
 
@@ -36,7 +36,7 @@ Keep the general layer small. Every line in `~/.claude/CLAUDE.md` is read in eve
 
 ## Reuse the method, not the answer
 
-Most good files have two parts: a way of working, which travels, and the facts, which don't. Split them and both get better.
+Most good files have two parts: a way of working, which travels and the facts, which don't. Split them and both get better.
 
 | Reuse this | Fill this in for each project |
 |---|---|
@@ -59,11 +59,11 @@ When two layers disagree, Claude Code doesn't treat every file the same way.
 | A skill with the same name | **Yours runs**, not the project's |
 | A skill from a plugin | Both stay available. The plugin's is called `/plugin-name:skill-name` |
 
-The skill row catches people out. If a teammate improves the project's `state-check` and you have an old copy in `~/.claude/skills/`, you keep running the old one. Use a plugin for skills that travel, and you avoid the clash.
+The skill row catches people out. If a teammate improves the project's `state-check` and you have an old copy in `~/.claude/skills/`, you keep running the old one. Use a plugin for skills that travel and you avoid the clash.
 
 ## Start the next project in 20 minutes
 
-1. Add your plugin to the project. This command records it in `.claude/settings.json`, and each teammate runs it once too. [Chapter 7](07-ship-share.md#package-it) shows how to add the marketplace first.
+1. Add your plugin to the project. This command records it in `.claude/settings.json` and each teammate runs it once too. [Chapter 7](07-ship-share.md#package-it) shows how to add the marketplace first.
 
    ```bash
    claude plugin install ai-playbook@ai-playbook --scope project
@@ -94,21 +94,21 @@ A correction starts low and moves up only when it proves itself:
 
 It works in the other direction too. When a general rule needs an exception, it wasn't general. Move it down.
 
-Claude also keeps notes of its own, called auto memory. They belong to one repository and stay on your computer, so your team never sees them. Run `/memory` now and then, and move anything the team needs into the project.
+Claude also keeps notes of its own, called auto memory. They belong to one repository and stay on your computer, so your team never sees them. Run `/memory` now and then and move anything the team needs into the project.
 
 ## Keep a steady rhythm
 
 | When | Do this |
 |---|---|
-| Every session | Start fresh with `/clear`, and point Claude to the brief and the latest decision |
+| Every session | Start fresh with `/clear` and point Claude to the brief and the latest decision |
 | Every week | Write down the corrections you made twice. Delete one line that no longer helps |
 | Every release | Update `DESIGN.md` and the decisions with what changed |
-| Every quarter | Run `/doctor prompt-audit`, update your plugin, and remove skills nobody used |
+| Every quarter | Run `/doctor prompt-audit`, update your plugin and remove skills nobody used |
 | When the project ends | Take the method with you and leave the facts behind |
 
 ## What never travels
 
-Some things stay in the project even when copying them would save time: customer data, research quotes, passwords and keys, and anything covered by an agreement with a client. Before you turn a project's skill into a reusable one, read it line by line for names, links and examples.
+Some things stay in the project even when copying them would save time: customer data, research quotes, passwords and keys and anything covered by an agreement with a client. Before you turn a project's skill into a reusable one, read it line by line for names, links and examples.
 
 ## The decision
 

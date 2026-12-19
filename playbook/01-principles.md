@@ -11,7 +11,7 @@ Claude Code can read your research, draw ten versions of a screen, write the com
 
 Treat everything Claude produces as a proposal. It can draft the problem statement, but you choose the problem. It can say a design passes, but you look at the design.
 
-This is easier when the decision points are agreed before the work starts. In this playbook there are five: which problem to solve, which direction to take, what counts as finished, whether the result is good enough, and whether it ships. Claude prepares each one. A named person makes it.
+This is easier when the decision points are agreed before the work starts. In this playbook there are five: which problem to solve, which direction to take, what counts as finished, whether the result is good enough and whether it ships. Claude prepares each one. A named person makes it.
 
 ## Start with the brief
 
@@ -32,7 +32,7 @@ Ask for evidence with every claim: the command and its output, the screenshot, t
 
 ## Go wide, then cut hard
 
-A second option costs almost nothing now, so ask for several and make them differ in approach. A change of colour doesn't count. Then cut. Ten prototypes only help if you learn something from them, and most teams already have more output than attention to review it.
+A second option costs almost nothing now, so ask for several and make them differ in approach. A change of colour doesn't count. Then cut. Ten prototypes only help if you learn something from them and most teams already have more output than attention to review it.
 
 ## Match control to risk
 
@@ -53,7 +53,7 @@ If you correct the same thing twice, it belongs in a file. A fact about the proj
 
 ## The whole loop
 
-The stages below are a map. You will jump back, often from a prototype to the problem, and that is the process working.
+The stages below are a map. You will jump back, often from a prototype to the problem and that is the process working.
 
 | Stage | Claude prepares | You decide | Chapter |
 |---|---|---|---|

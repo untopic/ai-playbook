@@ -19,7 +19,7 @@ Done when every section is filled, or marked "unknown" with the question that wo
 - **Problem:** who, when, cost. No solutions.
 - **Evidence:** finding and source, one per row. Then what is assumed.
 - **Outcome:** the change for the person, one target measure, one guardrail that must not get worse.
-- **Limits:** out of scope, and what can't be traded away.
+- **Limits:** out of scope and what can't be traded away.
 - **Finish line:** things that can be checked, including states and screen sizes.
 
 Keep it to one page. The person who owns the decision agrees it before design starts.

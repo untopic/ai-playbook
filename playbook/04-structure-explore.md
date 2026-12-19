@@ -9,7 +9,7 @@ You have a problem and a brief. Now find out what could solve it. The aim is ran
 
 ## Map the flow before the screens
 
-Ask Claude for the flow as plain text: the places a person visits, what they can do in each one, and where each action leads. A list is quick to change, and it shows gaps that a nice screen would hide.
+Ask Claude for the flow as plain text: the places a person visits, what they can do in each one and where each action leads. A list is quick to change and it shows gaps that a nice screen would hide.
 
 ```text
 Read docs/brief.md. Map the flow as places, actions and where each
@@ -25,7 +25,7 @@ Ten versions of one idea is one idea. Give each version a different approach to 
 
 ```text
 Propose ten ways to solve this, each based on a different principle.
-One line each: the principle, who it suits best, and what it gives up.
+One line each: the principle, who it suits best and what it gives up.
 Include one with no new screen and one you expect me to reject.
 ```
 
@@ -51,7 +51,7 @@ Claude can write the test script, take notes from the recording and compare what
 
 ## Cut
 
-Choose two or three to take forward, then one. For each version you drop, write one line saying why. That note saves you from exploring it again in six months, and it gives Claude a record to read. [A decision note](../templates/decision.md) takes two minutes.
+Choose two or three to take forward, then one. For each version you drop, write one line saying why. That note saves you from exploring it again in six months and it gives Claude a record to read. [A decision note](../templates/decision.md) takes two minutes.
 
 If the prototype surprised you, go back to the brief. Finding out that the problem was wrong is a good result from a day's work.
 

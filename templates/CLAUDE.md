@@ -2,7 +2,7 @@
 
 [One sentence: what this is and who uses it.]
 
-<!-- Keep this file under 200 lines. Before adding a line, ask: could Claude find this by reading the project, and would it look? If yes, leave it out. -->
+<!-- Keep this file under 200 lines. Before adding a line, ask: could Claude find this by reading the project and would it look? If yes, leave it out. -->
 
 ## Commands
 

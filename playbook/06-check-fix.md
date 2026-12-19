@@ -16,7 +16,7 @@ Each layer catches what the one before it can't:
 | Types, lint, tests | Broken code, broken rules | Claude, on every change |
 | The running page | Things that pass tests and look wrong | Claude, with a browser |
 | A fresh reviewer | Mistakes the author can't see | A separate agent |
-| A person | Whether it is right, and good | You |
+| A person | Whether it is right and good | You |
 
 If a check must pass before Claude can stop, make it a `Stop` hook in `.claude/settings.json`. If it must pass before anything merges, put it in CI.
 
@@ -42,7 +42,7 @@ Contrast is a good example of a check with a real threshold. Normal text needs a
 
 The session that wrote the code is a poor judge of it. `/code-review` looks at the diff in a separate context. For interface work, use the [design-reviewer agent](../agents/design-reviewer.md).
 
-Tell the reviewer what to look for and what to ignore. A reviewer asked to find problems will always find some, and fixing every one leads to code nobody needed.
+Tell the reviewer what to look for and what to ignore. A reviewer asked to find problems will always find some and fixing every one leads to code nobody needed.
 
 ```text
 Use a subagent to review this diff against docs/brief.md. Report
@@ -56,7 +56,7 @@ When something breaks, the quick patch is tempting and Claude is good at produci
 1. **Reproduce it.** Write the steps, or better, a failing test.
 2. **Find the cause.** Say what is happening and which evidence shows it.
 3. **Fix it once**, in the place every caller goes through.
-4. **Prove it.** The failing test passes, and so do the others.
+4. **Prove it.** The failing test passes and so do the others.
 
 After two failed fixes, stop. The session is now full of wrong theories. Write down what you ruled out, then start a fresh one with only that note.
 

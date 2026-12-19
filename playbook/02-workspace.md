@@ -1,13 +1,13 @@
 ---
 title: Workspace
 order: 2
-summary: The files and commands that set up Claude Code, what each one does, and which belong to you or to the project.
+summary: The files and commands that set up Claude Code, what each one does and which belong to you or to the project.
 figure: gauge
 ---
 
 > This chapter is about **Claude Code**. The files and commands below work in the terminal, the desktop app, the IDE extensions and on the web.
 
-Every Claude Code session starts with an empty memory. The workspace is what you leave on the desk for it: a few short files, the documents that hold your decisions, and the connections the task needs.
+Every Claude Code session starts with an empty memory. The workspace is what you leave on the desk for it: a few short files, the documents that hold your decisions and the connections the task needs.
 
 ## Lay out the project
 
@@ -43,7 +43,7 @@ Most files can live in two places. In your home folder they follow you into ever
 | Settings | `~/.claude/settings.json` | `.claude/settings.json`, or `.claude/settings.local.json` for you only |
 | `DESIGN.md` | Not used | `DESIGN.md` at the root |
 
-A simple test: if a line is true in every project you touch, it is global. If it is about this product, it is project. When a skill has the same name in both places, your global one wins. For agents it is the other way round, and the project one wins. [Chapter 9](09-ongoing-projects.md) goes further into what to share between projects.
+A simple test: if a line is true in every project you touch, it is global. If it is about this product, it is project. When a skill has the same name in both places, your global one wins. For agents it is the other way round and the project one wins. [Chapter 9](09-ongoing-projects.md) goes further into what to share between projects.
 
 ## CLAUDE.md
 
@@ -135,7 +135,7 @@ Limit `tools` to what the job needs. A reviewer with no Edit tool won't fix what
 
 ## DESIGN.md
 
-**What it is.** A plain-text file that describes your visual system. Exact values go in YAML tokens at the top, and the reasons go in Markdown below. Google published the format as an [open specification](https://github.com/google-labs-code/design.md), still marked alpha.
+**What it is.** A plain-text file that describes your visual system. Exact values go in YAML tokens at the top and the reasons go in Markdown below. Google published the format as an [open specification](https://github.com/google-labs-code/design.md), still marked alpha.
 
 **What it does.** It tells Claude what your product looks like, so a new screen looks like yours rather than anyone's. Claude Code doesn't read it on its own, so point to it from `CLAUDE.md`.
 
@@ -172,7 +172,7 @@ If your design system already lives in code, keep the code as the source and let
 | Describe how things look | `DESIGN.md` | When `CLAUDE.md` or a skill points to it |
 | Guarantee something | A hook or a deny rule | Claude Code applies it every time |
 
-The last row matters most. `CLAUDE.md` is guidance, and Claude usually follows it. If "usually" isn't good enough, move the rule into `.claude/settings.json`.
+The last row matters most. `CLAUDE.md` is guidance and Claude usually follows it. If "usually" isn't good enough, move the rule into `.claude/settings.json`.
 
 ```json
 {

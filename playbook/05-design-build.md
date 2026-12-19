@@ -5,11 +5,11 @@ summary: Turn the chosen direction into finished screens and code, with every st
 figure: tracer
 ---
 
-One direction has won. From here the work gets narrower and more exact, and design and engineering stop being separate phases. The same session can adjust a layout, build the component and show you both.
+One direction has won. From here the work gets narrower and more exact and design and engineering stop being separate phases. The same session can adjust a layout, build the component and show you both.
 
 ## Agree the plan
 
-Start a fresh session, point it at the brief and the decision note, and use plan mode. Ask for the files it expects to change, the components it will reuse, what it has to create, and the order of work.
+Start a fresh session, point it at the brief and the decision note and use plan mode. Ask for the files it expects to change, the components it will reuse, what it has to create and the order of work.
 
 Read the plan for size. If it adds a library, a new pattern or an option nobody asked for, take it out now. Removing a line from a plan is free.
 
@@ -29,12 +29,12 @@ Change one thing per round when you are judging a visual detail. With five chang
 
 ## Build every state
 
-Most unfinished work is missing a state nobody drew. Go through this list for each component, and let the `state-check` skill find what you missed:
+Most unfinished work is missing a state nobody drew. Go through this list for each component and let the `state-check` skill find what you missed:
 
 - **Default, hover, focus, active, disabled**
 - **Loading:** does the layout jump when the content arrives?
 - **Empty:** first use and no results are different situations
-- **Error:** what happened, and what can the person do now?
+- **Error:** what happened and what can the person do now?
 - **Partial:** some of the data arrived
 - **Extreme:** the longest name, the largest number, one item, thousands
 
@@ -54,11 +54,11 @@ Only after five noes should Claude write the smallest version that works. Don't 
 
 ## Use motion with a reason
 
-Motion should show where something came from, confirm an action or soften a change. Keep interface transitions short, usually under 300 milliseconds, and skip animation on things people do many times a day. Respect the reduced-motion setting from the first version.
+Motion should show where something came from, confirm an action or soften a change. Keep interface transitions short, usually under 300 milliseconds and skip animation on things people do many times a day. Respect the reduced-motion setting from the first version.
 
 ## Keep the loop tight
 
-Ask Claude to run the page, look at it and compare it with the design before it comes back to you. `/run` launches the project, and `/verify` confirms a change in the running app. Commit at each step that works, so going back is cheap.
+Ask Claude to run the page, look at it and compare it with the design before it comes back to you. `/run` launches the project and `/verify` confirms a change in the running app. Commit at each step that works, so going back is cheap.
 
 ## The decision
 
