@@ -23,6 +23,8 @@ Claude can draft it from the diff and the brief. Ask for five things:
 4. How it was checked, with the output.
 5. What is not covered.
 
+> **With Chromatic.** In point 1, link the Chromatic build instead of pasting images. The reviewer sees every changed story and can switch between before and after. Treat the visual review in Chromatic as one more gate: the pull request doesn't merge until a person approves the changes there. That person is often the designer, who can judge the result without reading the code.
+
 Then read the diff yourself before you ask anyone else to. You are the author, whoever typed it.
 
 ## Decide how to undo it

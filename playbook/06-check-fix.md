@@ -18,6 +18,8 @@ Each layer catches what the one before it can't:
 | A fresh reviewer | Mistakes the author can't see | A separate agent |
 | A person | Whether it is right and good | You |
 
+> **With Chromatic.** Add a layer after the running page: a snapshot of every story, compared with the last version a person approved. It catches changes nobody asked for, such as a button that moved because a shared token changed. Run it in CI on every pull request. Claude can read the result and fix what it caused, but it never accepts a new baseline. Accepting one says "this is how it should look" and that decision belongs to a person.
+
 If a check must pass before Claude can stop, make it a `Stop` hook in `.claude/settings.json`. If it must pass before anything merges, put it in CI.
 
 ## Try to break it
