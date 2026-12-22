@@ -76,8 +76,4 @@ cd site && npm install && npm run dev
 
 Corrections, better examples and stories of what didn't work are all welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Credits
-
-Written by [Miguel Medina](https://www.untopic.com). The structure of this repository is inspired by Monika Zapisek's [design-engineering-playbook](https://github.com/monikazapisek/design-engineering-playbook). The illustrations are made with Ryan's [anatomy](https://github.com/wheresryan22/anatomy). The articles and projects behind each chapter are in [Sources](playbook/10-sources.md).
-
 [MIT licence](LICENSE)
