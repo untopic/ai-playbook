@@ -21,7 +21,7 @@ const list = await chapters();
     <h2 id="contents" class="label">Chapters</h2>
     <ol class="rows">
       {list.map(({ href, data }) => (
-        <li><a href={href}><span class="no">Chapter {String(data.order).padStart(2, "0")}</span><span class="name">{data.title}</span><span class="what">{data.summary}</span></a></li>
+        <li><a href={href}><span class="no">{String(data.order).padStart(2, "0")}</span><span class="name">{data.title}</span><span class="what">{data.summary}</span></a></li>
       ))}
     </ol>
   </section>
