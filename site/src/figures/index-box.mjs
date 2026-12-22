@@ -2,7 +2,7 @@
 import { bench, smooth } from "./kit/bench.mjs";
 
 // scripts/check.mjs keeps these in step with the chapter titles
-export const CHAPTERS = ["Principles", "Workspace", "Discover and define", "Structure and explore", "Design and build", "Check and fix", "Ship and share", "My setup", "Ongoing projects", "Sources"];
+const CHAPTERS = ["Principles", "Workspace", "Discover and define", "Structure and explore", "Design and build", "Check and fix", "Ship and share", "My setup", "Ongoing projects", "Sources"];
 export const meta = {
   title: "The playbook",
   label: "A card index box with ten cards, one for each chapter. The chosen card rises above the others.",
