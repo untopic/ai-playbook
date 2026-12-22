@@ -1,0 +1,24 @@
+---
+// The thinking orb above the home headline: drawn on the server, then turned on a loop in the browser.
+import { figureSvg } from "../figures/kit/iso-kit.mjs";
+import { layers, SIZE } from "../figures/orb.mjs";
+const body = layers(0).map((layer) => `<g data-layer>${layer}</g>`).join("");
+---
+<div class="iso orb" aria-hidden="true" set:html={figureSvg({ width: SIZE, height: SIZE, label: "", body })} />
+
+<script>
+  import { layers } from "../figures/orb.mjs";
+  const PERIOD = 6000; // ms for one loop
+  const still = matchMedia("(prefers-reduced-motion: reduce)");
+  document.querySelectorAll<HTMLElement>(".orb").forEach((root) => {
+    const groups = [...root.querySelectorAll("[data-layer]")];
+    let shown: string[] = [], frame = 0, visible = false;
+    const tick = (now: number) => {
+      layers((now % PERIOD) / PERIOD).forEach((layer, i) => { if (layer !== shown[i]) groups[i].innerHTML = shown[i] = layer; });
+      frame = visible && !still.matches ? requestAnimationFrame(tick) : 0;
+    };
+    const run = () => { if (!frame && visible && !still.matches) frame = requestAnimationFrame(tick); };
+    new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; run(); }).observe(root);
+    still.addEventListener("change", run);
+  });
+</script>
