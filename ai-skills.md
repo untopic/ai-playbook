@@ -1,4 +1,4 @@
-# My AI skills
+# Skills inventory
 
 The 344 skills and commands installed in my Claude setup, grouped by the kind of work they support, plus 16 built into Claude Code. Inventory taken on 13 December 2026.
 
