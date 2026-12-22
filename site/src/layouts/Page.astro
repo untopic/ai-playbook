@@ -77,7 +77,7 @@ const title = name ? `${name} | ${NAME}` : NAME;
     )}
     <nav id="chapters" class="panel" popover aria-label="Chapters">
       <ol>
-        <li><a href={base} aria-current={home ? "page" : undefined}><span>00</span>Home</a></li>
+        <li><a href={base} aria-current={home ? "page" : undefined}><span>00</span>Index</a></li>
         {list.map(({ href, data }) => (
           <li><a href={href} aria-current={href === here ? "page" : undefined}><span>{String(data.order).padStart(2, "0")}</span>{data.title}</a></li>
         ))}
