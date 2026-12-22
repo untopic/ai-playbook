@@ -16,7 +16,6 @@ export const stageHtml = ({ meta, layers }) =>
 export function mount(root, { meta, layers }) {
   const stage = root.querySelector(".iso-stage");
   const groups = [...stage.querySelectorAll("[data-layer]")];
-  const readout = root.querySelector("[data-readout]");
   const button = root.querySelector(".tour");
   const still = matchMedia("(prefers-reduced-motion: reduce)");
   const step = meta.step ?? 1;
@@ -26,8 +25,7 @@ export function mount(root, { meta, layers }) {
   const draw = () => {
     layers(v).forEach((layer, index) => { if (layer !== shown[index]) groups[index].innerHTML = shown[index] = layer; });
     const text = meta.say(v);
-    if (readout.textContent !== text) {
-      readout.textContent = text;
+    if (stage.getAttribute("aria-valuetext") !== text) {
       stage.setAttribute("aria-valuenow", String(Math.round(v / step) * step));
       stage.setAttribute("aria-valuetext", text);
     }

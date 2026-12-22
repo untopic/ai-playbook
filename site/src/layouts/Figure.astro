@@ -3,10 +3,10 @@ import { plateHtml } from "../figures/kit/iso-kit.mjs";
 import { stageHtml } from "../figures/kit/stage.mjs";
 
 interface Props { name: string; number?: number }
-const { name, number } = Astro.props;
+const { name } = Astro.props;
 const figure = await import(`../figures/${name}.mjs`);
-const { meta } = figure;
-const html = plateHtml({ fig: number ? `Fig. ${String(number).padStart(2, "0")}` : "", title: meta.title, readout: meta.say(meta.start), keys: meta.keys, caption: meta.caption, body: stageHtml(figure) });
+// No visible text: the play/pause button is the only label. The stage keeps its aria text.
+const html = plateHtml({ fig: "", body: stageHtml(figure) });
 ---
 <div class="iso machine" data-figure={name} set:html={html} />
 
