@@ -8,7 +8,7 @@ interface Props { name?: string; description: string; sections?: { slug: string;
 const { name, description, sections = [] } = Astro.props;
 const list = await chapters();
 // What fades in as it reaches the screen. Hidden only when the script below can show it again.
-const entering = ".hero h1, .intro > *, .label, .rows li, .install > *, .opening > *, .wide > .machine, .prose > *, .turn a";
+const entering = ".hero h1, .intro, .label, .rows li, .install > *, .opening > *, .wide > .machine, .prose > *, .turn a";
 const enterCss = `@media screen and (prefers-reduced-motion: no-preference) { [data-theme] main :is(${entering}):not(.in) { opacity: 0; } }`;
 // The kit sets its light colours on each figure. Here they follow the page instead.
 const figureCss = ISO_CSS.replace('.iso[data-theme="light"]', ':root:not([data-theme="dark"]) .iso');

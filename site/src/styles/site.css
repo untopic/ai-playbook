@@ -67,11 +67,9 @@ a.pill:hover, button.pill:hover { background: var(--softer); }
 .panel a span { color: var(--muted); font-variant-numeric: tabular-nums; }
 
 /* Home */
-.hero { padding: clamp(152px, 15vw, 224px) var(--gutter) clamp(88px, 10vw, 148px); text-align: center; }
+.hero { padding: clamp(152px, 15vw, 224px) var(--gutter) clamp(24px, 4vw, 48px); text-align: center; }
 .hero h1 { font-size: clamp(36px, 7vw, 88px); }
-.intro { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 96px); align-items: center; font-size: clamp(20px, 2.2vw, 24px); line-height: 1.4; letter-spacing: -0.015em; }
-.intro p { max-width: 24em; margin: 0 0 1em; }
-.intro > * { min-width: 0; }
+.intro { max-width: 30em; margin: clamp(28px, 3vw, 40px) auto 0; font-size: clamp(20px, 2.2vw, 24px); line-height: 1.4; letter-spacing: -0.015em; text-wrap: balance; }
 .label { margin: 96px 0 20px; font-size: 17px; letter-spacing: 0; }
 .rows { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
 .rows li { border-bottom: 1px solid var(--line); }
@@ -143,8 +141,6 @@ footer a:hover { color: var(--ink); }
 
 @media (max-width: 760px) {
   .rows a { grid-template-columns: 1fr; gap: 4px; padding: 18px 0; }
-  .intro { grid-template-columns: 1fr; }
-  .intro p { max-width: none; }
   .install { grid-template-columns: 1fr; gap: 12px; margin-top: 80px; }
   .opening { padding: 116px 0 36px; }
   .prose { margin-top: 48px; }

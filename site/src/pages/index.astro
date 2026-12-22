@@ -1,19 +1,12 @@
 ---
 import Page from "../layouts/Page.astro";
-import Figure from "../layouts/Figure.astro";
 import { base, chapters, REPO } from "../playbook";
 const list = await chapters();
 ---
 <Page description="A guide to using Claude Code across product design and engineering, with skills, agents and templates to install.">
   <section class="hero">
     <h1>Product Design Engineering<br /> AI Playbook</h1>
-  </section>
-
-  <section class="wide intro">
-    <div>
-      <p>This is a working guide to designing and building digital products with AI. It follows a project from the first prompt to the pull request and shows what to hand over and what to keep at each step.</p>
-    </div>
-    <Figure name="flow" />
+    <p class="intro">This is a working guide to designing and building digital products with AI. It follows a project from the first prompt to the pull request and shows what to hand over and what to keep at each step.</p>
   </section>
 
   <section class="wide" aria-labelledby="contents">
