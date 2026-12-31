@@ -101,10 +101,6 @@ Use one route per source. If you install the same skills both ways, Claude sees 
 - **Read before installing.** I open the folder and look at any scripts. A skill runs with my permissions.
 - **Clean up monthly.** `/doctor` lists skills I haven't used. Each one I remove makes the others easier for Claude to find.
 
-## The illustrations
-
-The machines at the top of each chapter are made with [`anatomy`](https://github.com/wheresryan22/anatomy), a skill by Ryan that explains an idea as a working isometric object. Drag across them or use the arrow keys.
-
 ## Everything else
 
 The [full inventory](../ai-skills.md) lists every skill I have installed, grouped by the kind of work, with a link to each source. It was taken on 13 December 2026.
